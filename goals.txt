@@ -1,0 +1,3 @@
+learn git and github deepls
+understand ci/cd pipeline
+learn devops tools and automation
